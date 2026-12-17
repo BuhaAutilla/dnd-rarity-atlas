@@ -1,0 +1,25 @@
+{
+  "sheets_2018_2022": 7941,
+  "combos_2017": 156,
+  "most_common_2017": [
+    "Human",
+    "Fighter",
+    4888
+  ],
+  "rarest_2017": [
+    "Aasimar",
+    "Ranger",
+    60
+  ],
+  "human_barbarian_bard": 0,
+  "any_barbarian_bard": 8,
+  "multiclass_share_pct": 5.9,
+  "refused_pct": {
+    "1978": 33.3,
+    "1989": 17.5
+  },
+  "lift_when_bonus_fits": 1.52,
+  "lift_when_bonus_does_not": 0.66,
+  "pairs_bonus_fits": 23,
+  "pairs_bonus_does_not": 73
+}

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D&amp;D Rarity Atlas</title>
+<meta name="description" content="How rare is your Dungeons & Dragons character? Race and class combinations from real character sheets, and the rules that shaped them since 1974.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="D&amp;D Rarity Atlas">
+<meta property="og:description" content="Pick a race and a class and see how many characters share it. Includes rules from 1974 to 2024.">
+<meta property="og:url" content="https://buhaautilla.github.io/dnd-rarity-atlas/">
+<meta property="og:image" content="https://buhaautilla.github.io/dnd-rarity-atlas/assets/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://buhaautilla.github.io/dnd-rarity-atlas/">
+<link rel="icon" href="assets/d20.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav aria-label="Sections"><a href="#map">Map</a><a href="#why">Why</a><a href="#rules">Old rules</a><a href="#multi">Multiclass</a><a href="#trend">Trends</a><a href="#history">History</a><a href="#sources">Sources</a><a href="https://github.com/BuhaAutilla/dnd-rarity-atlas">GitHub</a></nav>
+<div class="heroin">
+<div>
+<h1>How rare is your D&amp;D character?</h1>
+<p>Counted from fifth edition characters made between 2017 and 2022. Add a second class for a multiclass character.</p>
+<div class="row">
+<label>Race<select id="race"></select></label>
+<label>Class<select id="c1"></select></label>
+<label>Second class<select id="c2"></select></label>
+</div>
+<div class="row"><button class="btn" type="button" id="common">Most common</button><button class="btn" type="button" id="rare">Random rare one</button><button class="btn" type="button" id="copy">Copy link</button></div>
+<div id="facts" aria-live="polite"></div>
+</div>
+<div id="die"></div>
+</div>
+</div></header>
+<noscript><p>This page draws its charts with JavaScript. The data is in the <a href="data/combos.csv">CSV files</a>.</p></noscript>
+<main>
+<section id="map"><div class="wrap">
+<h2>Every race with every class</h2>
+<p class="mut" data-mode="share">Percent of all characters. The paler the cell, the rarer the combination. Click a cell to load it above.</p>
+<p class="mut" data-mode="lift" hidden>How many times more or less often a combination appears than it would if players ignored race when choosing a class. Red is more often, teal is less often, a dash means too few characters to say.</p>
+<div class="row">
+<button class="btn" type="button" data-set="mode" data-v="share">Frequency</button>
+<button class="btn" type="button" data-set="mode" data-v="lift">Stereotypes</button>
+<button class="btn" type="button" data-set="period" data-v="2017">2017, 13 races</button>
+<button class="btn" type="button" data-set="period" data-v="2018-2022">2018–2022, 39 races</button>
+</div>
+<div class="rel" id="heat"></div>
+<div class="two" style="margin-top:40px">
+<div><h3>Ten most common, 2017</h3><div id="top"></div></div>
+<div><h3>Ten rarest, 2017</h3><div id="low"></div></div>
+</div>
+</div></section>
+
+<section id="why" class="tint"><div class="wrap">
+<h2>The rules push players toward stereotypes</h2>
+<p>In the 2014 rules each race raises certain ability scores, and each class leans on certain abilities. When a race’s +2 bonus matches what a class needs, the pairing shows up far more often than chance would give.</p>
+<div class="stats">
+<div><span class="num" id="fit"></span>the expected rate when the bonus fits the class, like a half-orc barbarian</div>
+<div><span class="num" id="nofit"></span>the expected rate when it does not, like a half-orc wizard</div>
+</div>
+<p class="mut">Eight races from the System Reference Document, 2017 data, geometric mean over <span id="fitn"></span> pairings. Humans are left out because they get +1 to everything. This is a correlation: fantasy tropes and the bonuses point the same way. The 2024 rules moved ability bonuses from species to background, so newer characters may look different.</p>
+<h3>Why barbarian-bards barely exist</h3>
+<p>Mixing the two takes Strength 13 and Charisma 13, and a raging barbarian can neither cast spells nor concentrate on them. Among <span id="n1"></span> sheets there were <span id="bb"></span> barbarian-bards and <span id="hbb"></span> human ones.</p>
+</div></section>
+
+<section id="rules"><div class="wrap">
+<h2>Much of this used to be illegal</h2>
+<p>Until 2000 the core rules told each race which classes it could take. Of the 2017 characters whose race and class both existed in the older book, this many would have been turned away:</p>
+<div class="stats">
+<div><span class="num" id="r78"></span>by the 1978 AD&amp;D Players Handbook</div>
+<div><span class="num" id="r89"></span>by the 1989 second edition</div>
+<div><span class="num">0%</span>since third edition in 2000, which opened every class to every race</div>
+</div>
+<div class="row">
+<button class="btn" type="button" data-set="edition" data-v="1974">1974, with Greyhawk</button>
+<button class="btn" type="button" data-set="edition" data-v="1978">1978, AD&amp;D</button>
+<button class="btn" type="button" data-set="edition" data-v="1989">1989, AD&amp;D 2e</button>
+</div>
+<div class="key"><span><i class="yes"></i>✓ allowed</span><span><i class="npc"></i>NPC, non-player characters only</span><span><i class="no"></i>✕ not allowed</span></div>
+<div class="rel" id="legal"></div>
+<p class="mut" style="margin-top:12px">Level limits for non-humans are not shown. Optional rules and later supplements loosened some of these bans.</p>
+</div></section>
+
+<section id="multi" class="tint"><div class="wrap">
+<h2>Almost every multiclass is rare</h2>
+<p class="mut">Characters of any race that combine two classes, out of <span id="n2"></span> sheets from 2018 to 2022. Single digits here are mostly chance.</p>
+<div class="rel" id="pairs"></div>
+</div></section>
+
+<section id="trend"><div class="wrap">
+<h2>Popularity year by year</h2>
+<p class="mut">Share of characters. Your pick is in color. The 2017 circles come from a different source, so no line connects them. 2022 stops in August.</p>
+<div class="two">
+<div><h3>Races</h3><div class="rel" id="trendR"></div></div>
+<div><h3>Classes</h3><div class="rel" id="trendC"></div></div>
+</div>
+</div></section>
+
+<section id="history" class="tint"><div class="wrap">
+<h2>When each option arrived</h2>
+<p class="mut">Point at a dot to see the book.</p>
+<div class="key"><span><span class="dot core"></span> core rules</span><span><span class="dot"></span> supplement or magazine</span><span>blank: none found</span></div>
+<div class="two"><div><h3>Races</h3><div class="rel" id="edR"></div></div><div><h3>Classes</h3><div class="rel" id="edC"></div></div></div>
+</div></section>
+
+<section id="races"><div class="wrap">
+<h2>All 39 races, common to rare</h2>
+<p class="mut">2018–2022. The rarest come from setting books many tables never open.</p>
+<div id="all"></div>
+</div></section>
+
+<section id="sources" class="tint"><div class="wrap">
+<h2>Data and sources</h2>
+<p><b>2017.</b> Characters made on D&amp;D Beyond from August 15 to September 15, 2017, published by FiveThirtyEight as counts per 100,000 characters. The original article’s address now leads elsewhere, so the numbers come from a <a href="https://github.com/oganm/dndstats">copy kept by Ogan Mancarci</a>.</p>
+<p><b>2018–2022.</b> <a href="https://github.com/oganm/dnddata">dnddata</a>, unique character sheets from Mancarci’s own apps. It is a much smaller and self-selected sample. Homebrew races count toward the total but are not shown. Sheets with five or more classes were dropped as tests.</p>
+<p>A multiclass character counts once for each of its classes. No public counts of combinations were found for editions before the fifth or for the 2024 rules. The rarity tiers are this page’s own: common from 2%, uncommon from 1%, rare from 0.4%, very rare from 0.15%, legendary below that.</p>
+<p>Tables from the 1978 and 1989 books were checked against reader transcriptions, not the printed pages.</p>
+<h3>References</h3>
+<ol class="src" id="refs"></ol>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>Code under the MIT license. <a href="https://github.com/BuhaAutilla/dnd-rarity-atlas">Source and data on GitHub</a>.</p>
+<p>This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at <a href="https://dnd.wizards.com/resources/systems-reference-document">https://dnd.wizards.com/resources/systems-reference-document</a>. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</p>
+<p>An unofficial fan project, not affiliated with or endorsed by Wizards of the Coast.</p>
+</div></footer>
+<script src="vendor/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+kind,name,edition,status,book,source
+race,Human,1974,core,Core rules,lore_races
+race,Human,1978,core,Core rules,lore_races
+race,Human,1989,core,Core rules,lore_races
+race,Human,2000,core,Core rules,lore_races
+race,Human,2008,core,Core rules,lore_races
+race,Human,2014,core,Core rules,lore_races
+race,Human,2024,core,Core rules,species_2024
+race,Elf,1974,core,Core rules,lore_races
+race,Elf,1978,core,Core rules,lore_races
+race,Elf,1989,core,Core rules,lore_races
+race,Elf,2000,core,Core rules,lore_races
+race,Elf,2008,core,Core rules,lore_races
+race,Elf,2014,core,Core rules,lore_races
+race,Elf,2024,core,Core rules,species_2024
+race,Dwarf,1974,core,Core rules,lore_races
+race,Dwarf,1978,core,Core rules,lore_races
+race,Dwarf,1989,core,Core rules,lore_races
+race,Dwarf,2000,core,Core rules,lore_races
+race,Dwarf,2008,core,Core rules,lore_races
+race,Dwarf,2014,core,Core rules,lore_races
+race,Dwarf,2024,core,Core rules,species_2024
+race,Halfling,1974,core,Core rules,lore_races
+race,Halfling,1978,core,Core rules,lore_races
+race,Halfling,1989,core,Core rules,lore_races
+race,Halfling,2000,core,Core rules,lore_races
+race,Halfling,2008,core,Core rules,lore_races
+race,Halfling,2014,core,Core rules,lore_races
+race,Halfling,2024,core,Core rules,species_2024
+race,Half-Elf,1974,supplement,Supplement I: Greyhawk (1975),project_races
+race,Half-Elf,1978,core,Core rules,lore_races
+race,Half-Elf,1989,core,Core rules,lore_races
+race,Half-Elf,2000,core,Core rules,lore_races
+race,Half-Elf,2008,core,Core rules,lore_races
+race,Half-Elf,2014,core,Core rules,lore_races
+race,Half-Elf,2024,supplement,"Older version, usable with the 2024 rules",species_2024
+race,Gnome,1974,none,,
+race,Gnome,1978,core,Core rules,lore_races
+race,Gnome,1989,core,Core rules,lore_races
+race,Gnome,2000,core,Core rules,lore_races
+race,Gnome,2008,supplement,Player's Handbook 2 (2009),project_races
+race,Gnome,2014,core,Core rules,lore_races
+race,Gnome,2024,core,Core rules,species_2024
+race,Half-Orc,1974,none,,
+race,Half-Orc,1978,core,Core rules,lore_races
+race,Half-Orc,1989,supplement,The Complete Book of Humanoids (1993),project_races
+race,Half-Orc,2000,core,Core rules,lore_races
+race,Half-Orc,2008,supplement,Player's Handbook 2 (2009),project_races
+race,Half-Orc,2014,core,Core rules,lore_races
+race,Half-Orc,2024,supplement,"Older version, usable with the 2024 rules",species_2024
+race,Tiefling,1974,none,,
+race,Tiefling,1978,none,,
+race,Tiefling,1989,supplement,Planescape Campaign Setting (1994),wiki_tiefling
+race,Tiefling,2000,supplement,Forgotten Realms Campaign Setting (2001),wiki_tiefling
+race,Tiefling,2008,core,Core rules,lore_races
+race,Tiefling,2014,core,Core rules,lore_races
+race,Tiefling,2024,core,Core rules,species_2024
+race,Dragonborn,1974,none,,
+race,Dragonborn,1978,none,,
+race,Dragonborn,1989,none,,
+race,Dragonborn,2000,supplement,"Races of the Dragon (2006), as a template",project_races
+race,Dragonborn,2008,core,Core rules,lore_races
+race,Dragonborn,2014,core,Core rules,lore_races
+race,Dragonborn,2024,core,Core rules,species_2024
+race,Orc,1974,none,,
+race,Orc,1978,none,,
+race,Orc,1989,supplement,The Complete Book of Humanoids (1993),wiki_orc
+race,Orc,2000,supplement,"Monster Manual (3.5), as a monster entry",project_races
+race,Orc,2008,supplement,Monster Manual (2008),wiki_orc
+race,Orc,2014,supplement,Volo's Guide to Monsters (2016),wiki_orc
+race,Orc,2024,core,Core rules,species_2024
+race,Goliath,1974,none,,
+race,Goliath,1978,none,,
+race,Goliath,1989,none,,
+race,Goliath,2000,supplement,Races of Stone (2004),lore_goliath
+race,Goliath,2008,supplement,Player's Handbook 2 (2009),lore_goliath
+race,Goliath,2014,supplement,Elemental Evil Player's Companion (2015),ee_companion
+race,Goliath,2024,core,Core rules,species_2024
+race,Aasimar,1974,none,,
+race,Aasimar,1978,none,,
+race,Aasimar,1989,supplement,Planewalker's Handbook (1996),project_races
+race,Aasimar,2000,supplement,Forgotten Realms Campaign Setting (2001),project_races
+race,Aasimar,2008,supplement,"Player's Handbook 2 (2009), reworked as the deva",project_races
+race,Aasimar,2014,supplement,Volo's Guide to Monsters (2016),project_races
+race,Aasimar,2024,core,Core rules,species_2024
+race,Genasi,1974,none,,
+race,Genasi,1978,none,,
+race,Genasi,1989,supplement,Planewalker's Handbook (1996),genasi
+race,Genasi,2000,supplement,Forgotten Realms Campaign Setting (2001),genasi
+race,Genasi,2008,supplement,Forgotten Realms Player's Guide (2008),project_races
+race,Genasi,2014,supplement,Elemental Evil Player's Companion (2015),ee_companion
+race,Genasi,2024,supplement,"Older version, usable with the 2024 rules",species_2024
+race,Aarakocra,1974,none,,
+race,Aarakocra,1978,none,,
+race,Aarakocra,1989,supplement,The Complete Book of Humanoids (1993),project_races
+race,Aarakocra,2000,supplement,Races of Faerûn (2003),project_races
+race,Aarakocra,2008,none,,
+race,Aarakocra,2014,supplement,Elemental Evil Player's Companion (2015),ee_companion
+race,Aarakocra,2024,supplement,"Older version, usable with the 2024 rules",species_2024
+class,Fighter,1974,core,Core rules,wiki_classes
+class,Fighter,1978,core,Core rules,wiki_classes
+class,Fighter,1989,core,Core rules,wiki_classes
+class,Fighter,2000,core,Core rules,wiki_classes
+class,Fighter,2008,core,Core rules,wiki_classes
+class,Fighter,2014,core,Core rules,wiki_classes
+class,Fighter,2024,core,Core rules,wiki_classes
+class,Wizard,1974,core,Core rules,wiki_classes
+class,Wizard,1978,core,Core rules,wiki_classes
+class,Wizard,1989,core,Core rules,wiki_classes
+class,Wizard,2000,core,Core rules,wiki_classes
+class,Wizard,2008,core,Core rules,wiki_classes
+class,Wizard,2014,core,Core rules,wiki_classes
+class,Wizard,2024,core,Core rules,wiki_classes
+class,Cleric,1974,core,Core rules,wiki_classes
+class,Cleric,1978,core,Core rules,wiki_classes
+class,Cleric,1989,core,Core rules,wiki_classes
+class,Cleric,2000,core,Core rules,wiki_classes
+class,Cleric,2008,core,Core rules,wiki_classes
+class,Cleric,2014,core,Core rules,wiki_classes
+class,Cleric,2024,core,Core rules,wiki_classes
+class,Rogue,1974,supplement,"Supplement I: Greyhawk (1975), as the thief",wiki_classes
+class,Rogue,1978,core,Core rules,wiki_classes
+class,Rogue,1989,core,Core rules,wiki_classes
+class,Rogue,2000,core,Core rules,wiki_classes
+class,Rogue,2008,core,Core rules,wiki_classes
+class,Rogue,2014,core,Core rules,wiki_classes
+class,Rogue,2024,core,Core rules,wiki_classes
+class,Paladin,1974,supplement,Supplement I: Greyhawk (1975),wiki_classes
+class,Paladin,1978,core,Core rules,wiki_classes
+class,Paladin,1989,core,Core rules,wiki_classes
+class,Paladin,2000,core,Core rules,wiki_classes
+class,Paladin,2008,core,Core rules,wiki_classes
+class,Paladin,2014,core,Core rules,wiki_classes
+class,Paladin,2024,core,Core rules,wiki_classes
+class,Ranger,1974,supplement,The Strategic Review vol. 1 no. 2 (1975),grognardia
+class,Ranger,1978,core,Core rules,wiki_classes
+class,Ranger,1989,core,Core rules,wiki_classes
+class,Ranger,2000,core,Core rules,wiki_classes
+class,Ranger,2008,core,Core rules,wiki_classes
+class,Ranger,2014,core,Core rules,wiki_classes
+class,Ranger,2024,core,Core rules,wiki_classes
+class,Druid,1974,supplement,Supplement III: Eldritch Wizardry (1976),wiki_classes
+class,Druid,1978,core,Core rules,wiki_classes
+class,Druid,1989,core,Core rules,wiki_classes
+class,Druid,2000,core,Core rules,wiki_classes
+class,Druid,2008,supplement,Player's Handbook 2 (2009),wiki_classes
+class,Druid,2014,core,Core rules,wiki_classes
+class,Druid,2024,core,Core rules,wiki_classes
+class,Bard,1974,supplement,The Strategic Review vol. 2 no. 1 (1976),grognardia
+class,Bard,1978,core,Core rules,wiki_classes
+class,Bard,1989,core,Core rules,wiki_classes
+class,Bard,2000,core,Core rules,wiki_classes
+class,Bard,2008,supplement,Player's Handbook 2 (2009),wiki_classes
+class,Bard,2014,core,Core rules,wiki_classes
+class,Bard,2024,core,Core rules,wiki_classes
+class,Monk,1974,supplement,Supplement II: Blackmoor (1975),wiki_classes
+class,Monk,1978,core,Core rules,wiki_classes
+class,Monk,1989,supplement,Player's Option: Spells & Magic (1996),wiki_monk
+class,Monk,2000,core,Core rules,wiki_classes
+class,Monk,2008,supplement,Player's Handbook 3 (2010),wiki_classes
+class,Monk,2014,core,Core rules,wiki_classes
+class,Monk,2024,core,Core rules,wiki_classes
+class,Barbarian,1974,none,,
+class,Barbarian,1978,supplement,Unearthed Arcana (1985),wiki_classes
+class,Barbarian,1989,supplement,The Complete Barbarian's Handbook (1995),wiki_books
+class,Barbarian,2000,core,Core rules,wiki_classes
+class,Barbarian,2008,supplement,Player's Handbook 2 (2009),wiki_classes
+class,Barbarian,2014,core,Core rules,wiki_classes
+class,Barbarian,2024,core,Core rules,wiki_classes
+class,Sorcerer,1974,none,,
+class,Sorcerer,1978,none,,
+class,Sorcerer,1989,none,,
+class,Sorcerer,2000,core,Core rules,wiki_classes
+class,Sorcerer,2008,supplement,Player's Handbook 2 (2009),wiki_classes
+class,Sorcerer,2014,core,Core rules,wiki_classes
+class,Sorcerer,2024,core,Core rules,wiki_classes
+class,Warlock,1974,none,,
+class,Warlock,1978,none,,
+class,Warlock,1989,none,,
+class,Warlock,2000,supplement,Complete Arcane (2004),wiki_classes
+class,Warlock,2008,core,Core rules,wiki_classes
+class,Warlock,2014,core,Core rules,wiki_classes
+class,Warlock,2024,core,Core rules,wiki_classes
+class,Artificer,1974,none,,
+class,Artificer,1978,none,,
+class,Artificer,1989,supplement,"Player's Option: Spells & Magic (1996), as a wizard specialist",wiki_artificer
+class,Artificer,2000,supplement,Eberron Campaign Setting (2004),wiki_artificer
+class,Artificer,2008,supplement,Eberron Player's Guide (2009),wiki_classes
+class,Artificer,2014,supplement,Eberron: Rising from the Last War (2019),wiki_classes
+class,Artificer,2024,supplement,Eberron: Forge of the Artificer (2025),forge

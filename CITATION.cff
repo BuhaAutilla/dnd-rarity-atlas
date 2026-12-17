@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this dataset or page, please cite it.
+title: D&D Rarity Atlas
+type: dataset
+authors:
+  - alias: BuhaAutilla
+repository-code: https://github.com/BuhaAutilla/dnd-rarity-atlas
+url: https://buhaautilla.github.io/dnd-rarity-atlas/
+license: MIT
+version: 1.0.0
+date-released: 2026-12-17
