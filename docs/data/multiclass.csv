@@ -13,12 +13,12 @@ Elf,Fighter,Ranger,4
 Elf,Fighter,Rogue,4
 Half-Elf,Fighter,Warlock,4
 Half-Elf,Rogue,Warlock,4
-Homebrew,Barbarian,Fighter,4
 Human,Cleric,Monk,4
 Human,Fighter,Monk,4
 Human,Fighter,Paladin,4
 Human,Rogue,Warlock,4
 Tabaxi,Rogue,Warlock,4
+Unlisted,Barbarian,Fighter,4
 Aasimar,Sorcerer,Warlock,3
 Bugbear,Barbarian,Fighter,3
 Bugbear,Barbarian,Rogue,3
@@ -26,8 +26,6 @@ Gnome,Fighter,Wizard,3
 Half-Elf,Paladin,Warlock,3
 Halfling,Fighter,Rogue,3
 Hobgoblin,Fighter,Rogue,3
-Homebrew,Fighter,Rogue,3
-Homebrew,Ranger,Rogue,3
 Human,Artificer,Wizard,3
 Human,Barbarian,Druid,3
 Human,Bard,Cleric,3
@@ -39,6 +37,8 @@ Tabaxi,Bard,Warlock,3
 Tabaxi,Fighter,Rogue,3
 Tiefling,Rogue,Wizard,3
 Tiefling,Sorcerer,Warlock,3
+Unlisted,Fighter,Rogue,3
+Unlisted,Ranger,Rogue,3
 Warforged,Artificer,Fighter,3
 Warforged,Artificer,Wizard,3
 Warforged,Fighter,Wizard,3
@@ -46,7 +46,7 @@ Aasimar,Fighter,Sorcerer,2
 Aasimar,Fighter,Warlock,2
 Aasimar,Paladin,Warlock,2
 Bugbear,Barbarian,Bard,2
-Custom lineage,Barbarian,Fighter,2
+Custom,Barbarian,Fighter,2
 Dragonborn,Barbarian,Fighter,2
 Dwarf,Barbarian,Fighter,2
 Dwarf,Cleric,Monk,2
@@ -70,7 +70,6 @@ Half-Orc,Fighter,Paladin,2
 Halfling,Barbarian,Sorcerer,2
 Halfling,Bard,Fighter,2
 Halfling,Rogue,Wizard,2
-Homebrew,Sorcerer,Warlock,2
 Human,Artificer,Fighter,2
 Human,Barbarian,Cleric,2
 Human,Barbarian,Sorcerer,2
@@ -88,6 +87,7 @@ Tabaxi,Ranger,Rogue,2
 Tiefling,Barbarian,Druid,2
 Tiefling,Cleric,Rogue,2
 Tiefling,Paladin,Warlock,2
+Unlisted,Sorcerer,Warlock,2
 Aarakocra,Barbarian,Rogue,1
 Aarakocra,Cleric,Druid,1
 Aarakocra,Cleric,Fighter,1
@@ -118,13 +118,13 @@ Changeling,Barbarian,Sorcerer,1
 Changeling,Bard,Rogue,1
 Changeling,Bard,Warlock,1
 Changeling,Cleric,Wizard,1
-Custom lineage,Artificer,Rogue,1
-Custom lineage,Artificer,Wizard,1
-Custom lineage,Bard,Monk,1
-Custom lineage,Bard,Rogue,1
-Custom lineage,Cleric,Wizard,1
-Custom lineage,Fighter,Ranger,1
-Custom lineage,Sorcerer,Warlock,1
+Custom,Artificer,Rogue,1
+Custom,Artificer,Wizard,1
+Custom,Bard,Monk,1
+Custom,Bard,Rogue,1
+Custom,Cleric,Wizard,1
+Custom,Fighter,Ranger,1
+Custom,Sorcerer,Warlock,1
 Dragonborn,Barbarian,Warlock,1
 Dragonborn,Barbarian,Wizard,1
 Dragonborn,Bard,Rogue,1
@@ -221,17 +221,6 @@ Halfling,Sorcerer,Wizard,1
 Hobgoblin,Cleric,Fighter,1
 Hobgoblin,Fighter,Paladin,1
 Hobgoblin,Paladin,Rogue,1
-Homebrew,Artificer,Cleric,1
-Homebrew,Artificer,Wizard,1
-Homebrew,Barbarian,Monk,1
-Homebrew,Barbarian,Paladin,1
-Homebrew,Barbarian,Ranger,1
-Homebrew,Barbarian,Wizard,1
-Homebrew,Bard,Paladin,1
-Homebrew,Bard,Rogue,1
-Homebrew,Cleric,Paladin,1
-Homebrew,Fighter,Monk,1
-Homebrew,Monk,Rogue,1
 Human,Barbarian,Monk,1
 Human,Barbarian,Paladin,1
 Human,Barbarian,Ranger,1
@@ -305,6 +294,17 @@ Tortle,Cleric,Monk,1
 Tortle,Druid,Ranger,1
 Tortle,Fighter,Warlock,1
 Triton,Cleric,Sorcerer,1
+Unlisted,Artificer,Cleric,1
+Unlisted,Artificer,Wizard,1
+Unlisted,Barbarian,Monk,1
+Unlisted,Barbarian,Paladin,1
+Unlisted,Barbarian,Ranger,1
+Unlisted,Barbarian,Wizard,1
+Unlisted,Bard,Paladin,1
+Unlisted,Bard,Rogue,1
+Unlisted,Cleric,Paladin,1
+Unlisted,Fighter,Monk,1
+Unlisted,Monk,Rogue,1
 Vedalken,Monk,Wizard,1
 Warforged,Artificer,Warlock,1
 Warforged,Barbarian,Fighter,1
