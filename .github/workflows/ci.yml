@@ -17,7 +17,15 @@ jobs:
         run: python scripts/build_data.py
       - name: Published files match a clean rebuild
         run: git diff --exit-code
-      - name: Test
+      - name: Reconcile source rows and test the published data
         run: python -m unittest discover tests
-      - name: Check the page script
-        run: node --check docs/app.js
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Check the page and test the atlas model
+        run: |
+          node --check docs/app.js
+          node --test tests/model.test.mjs
+      - name: Test page interactions in Chrome
+        run: python tests/browser.py
+

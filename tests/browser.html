@@ -1,0 +1,94 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Atlas interaction checks</title>
+<pre id="result">Running</pre>
+<iframe id="page" title="Atlas" width="1150" height="800" style="position:absolute;left:-2000px"></iframe>
+<script type="module">
+const frame = document.querySelector('#page');
+const result = document.querySelector('#result');
+const get = selector => frame.contentDocument.querySelector(selector);
+const all = selector => frame.contentDocument.querySelectorAll(selector);
+const die = () => get('#die svg').getAttribute('aria-label');
+const messages = [];
+
+function check(condition, message) {
+  if (!condition) throw new Error(message);
+  messages.push(message);
+}
+async function openAtlas(path) {
+  await new Promise(resolve => {
+    frame.onload = resolve;
+    frame.src = path;
+  });
+  const doc = frame.contentDocument;
+  const ready = () => get('#annual table') || get('#facts button');
+  if (!ready()) await new Promise(resolve => {
+    const observer = new MutationObserver(() => {
+      if (ready()) {
+        observer.disconnect();
+        resolve();
+      }
+    });
+    observer.observe(doc.body, { childList: true, subtree: true });
+  });
+  if (get('#facts button')) throw new Error(get('#facts').textContent);
+  await doc.fonts.ready;
+}
+try {
+  await openAtlas('./?race=Human&class=Fighter');
+  check(die().includes('1 in 20') && all('#heat button').length === 156, '2017 starts at 1 in 20');
+  get('#map [data-v="2018-2022"]').click();
+  const cell = get('#heat tr[data-race="Human"] [data-cls="Fighter"]');
+  check(cell.textContent === '4.46' && die().includes('1 in 22'), 'Frequency and die agree in the later sample');
+  check(all('#heat button').length === 507 && get('#ties').textContent.includes('63 pairings') &&
+    get('#top-title').textContent.includes('2018–2022'), 'Rankings and grid use the active sample');
+  cell.focus();
+  cell.click();
+  check(frame.contentDocument.activeElement === cell, 'Heatmap retains keyboard focus');
+  cell.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', bubbles: true }));
+  check(frame.contentDocument.activeElement === cell.closest('td').nextElementSibling.firstChild, 'Right arrow moves to the adjacent cell');
+  get('[data-v="lift"]').click();
+  get('[data-v="1978"]').click();
+  check(get('#heat tr[data-race="Dwarf"] [data-cls="Fighter"]').textContent === '×1.19', 'Sheet lift uses the correct marginals');
+  check(get('#heat tr[data-race="Vedalken"] [data-cls="Fighter"]').textContent === '–', 'The cutoff hides sparse expected counts');
+  const url = frame.contentWindow.location.href;
+  await openAtlas(url);
+  check(die().includes('1 in 22') && get('[data-v="lift"]').ariaPressed === 'true' &&
+    get('[data-v="1978"]').ariaPressed === 'true', 'Reload restores filters and result');
+  get('[data-v="share"]').click();
+  get('#rare').click();
+  check(die().includes('Legendary') && die().includes('2018–2022'), 'Random selection uses observed legendary pairings');
+  get('#heat tr[data-race="Kenku"] [data-cls="Barbarian"]').click();
+  check(die().includes('1 in 7,941'), 'Singleton odds use the full sample');
+  get('#heat tr[data-race="Vedalken"] [data-cls="Barbarian"]').click();
+  check(die().includes('Not observed'), 'A zero has no rarity tier');
+  get('header [data-v="2017"]').click();
+  check(die().includes('No coverage'), 'Coverage and zero are distinct');
+  get('#common').click();
+  const pair = get('#pairs [data-pair="Fighter|Rogue"]');
+  pair.focus();
+  pair.click();
+  check(get('#facts').textContent.includes('11 of 7,941') && pair === frame.contentDocument.activeElement, 'Pair changes sample and preserves focus');
+  check(all('#trendR circle').length === 0 && all('#trendC circle').length === 12, 'Only classes have 2017 markers');
+  check(get('#annual tbody tr').textContent.includes('Unavailable'), 'Annual table identifies missing data');
+  await openAtlas(frame.contentWindow.location.href);
+  check(get('#facts').textContent.includes('11 of 7,941') && get('#facts').textContent.includes('38 sheets'),
+    'A shared pair link restores both the race-specific and all-race counts');
+  await openAtlas('./?race=Gnome&class=Wizard&edition=1989');
+  check(get('#facts').textContent.includes('Illusionist only'), 'Conditional historical access is visible');
+  for (const width of [360, 820, 1150]) {
+    frame.width = width;
+    const root = frame.contentDocument.documentElement;
+    const visible = [...all('header button, header select, #die svg, #map .row button')].every(node => {
+      const rect = node.getBoundingClientRect();
+      return rect.width > 0 && rect.left >= 0 && rect.right <= root.clientWidth + 1;
+    });
+    check(root.scrollWidth <= root.clientWidth && visible, 'Controls fit ' + width + 'px');
+  }
+  result.textContent = messages.join('\n');
+  result.dataset.result = 'pass';
+} catch (error) {
+  result.textContent = messages.join('\n') + '\nFAILED ' + error.stack;
+  result.dataset.result = 'fail';
+}
+</script>
