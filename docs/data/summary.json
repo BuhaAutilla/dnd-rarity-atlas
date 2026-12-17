@@ -14,6 +14,26 @@
   "human_barbarian_bard": 0,
   "any_barbarian_bard": 8,
   "multiclass_share_pct": 5.9,
+  "multiclass_sheets": 466,
+  "sheets_with_tracked_pairs": 465,
+  "sheets_with_unlisted_classes": 32,
+  "sheets_without_tracked_classes": 31,
+  "sheets_without_listed_race": 181,
+  "trend_excluded": 13,
+  "trend_first": "2018-04-16",
+  "trend_last": "2022-08-23",
+  "rule_entry_rates_per_100k": {
+    "1978": {
+      "restricted": 20747,
+      "matched": 62394,
+      "pct": 33.3
+    },
+    "1989": {
+      "restricted": 9526,
+      "matched": 54554,
+      "pct": 17.5
+    }
+  },
   "refused_pct": {
     "1978": 33.3,
     "1989": 17.5
